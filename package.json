@@ -1,0 +1,31 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "Projeto sincronizado automaticamente via script Termux.",
+  "homepage": "https://github.com/ronilson-users/CODE_SKILLS#readme",
+  "bugs": {
+    "url": "https://github.com/ronilson-users/CODE_SKILLS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ronilson-users/CODE_SKILLS.git"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "y",
+    "commit": "cz"
+  },
+  "devDependencies": {
+    "commitizen": "^6.1.0",
+    "cz-customizable": "^7.5.4"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-customizable"
+    },
+    "cz-customizable": {
+      "config": "cz-config.js"
+    }
+  }
+}
